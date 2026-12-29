@@ -47,3 +47,8 @@ I am open to internships, entry-level opportunities, collaborations and opportun
 I welcome opportunities to learn, collaborate and connect with professionals across different fields.
 
 Thank you for visiting my portfolio!
+
+
+## My Projects
+
+- [Digital Marketing Portfolio](https://github.com/Classy-tifeh/Digital-Marketing-portfolio-)
