@@ -52,3 +52,6 @@ Thank you for visiting my portfolio!
 ## My Projects
 
 - [Digital Marketing Portfolio](https://github.com/Classy-tifeh/Digital-Marketing-portfolio-)
+
+## Connect with Me
+- [https://www.linkedin.com/in/boluwatife-mabayoje-621782423
