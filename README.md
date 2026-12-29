@@ -1,4 +1,4 @@
-# professional-portfolio
+# Professional-Portfolio
 My professional portfolio showcasing my learning journey, skills, and projects.
 Hi, I'm an Emerging Multidisciplinary Professional 👋
 
